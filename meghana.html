@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Meghana ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        .heart {
+            font-size: 80px;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .message {
+            background: rgba(255,255,255,0.15);
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: auto;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        button {
+            font-size: 1.2em;
+            padding: 12px 25px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        .yes {
+            background-color: #00e676;
+            color: #000;
+        }
+
+        .no {
+            background-color: #ff1744;
+            color: #fff;
+            position: absolute;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>Dear Meghana</h1>
+    <h2>I Have Something Special to Say...</h2>
+
+    <div class="message">
+        Meghana,<br><br>
+        From the day I saw you, something changed inside me.  
+        Your smile, your presence, your vibe — everything feels different and beautiful.  
+        I may not be perfect, but my feelings for you are real and pure.<br><br>
+        I don’t know what the future holds, but I know one thing for sure —  
+        I want **you** in it.<br><br>
+        ❤️
+    </div>
+
+    <h2>Will You Be Mine?</h2>
+
+    <div class="buttons">
+        <button class="yes" onclick="yesClick()">YES ❤️</button>
+        <button class="no" id="noBtn" onmouseover="moveNo()">NO 💔</button>
+    </div>
+
+    <footer>
+        Made with love by someone who truly cares 💕
+    </footer>
+</div>
+
+<script>
+    function yesClick() {
+        alert("You just made me the happiest person alive 💖🥺");
+    }
+
+    function moveNo() {
+        const btn = document.getElementById("noBtn");
+        const x = Math.random() * (window.innerWidth - btn.clientWidth);
+        const y = Math.random() * (window.innerHeight - btn.clientHeight);
+        btn.style.left = x + "px";
+        btn.style.top = y + "px";
+    }
+</script>
+
+</body>
+</html>
